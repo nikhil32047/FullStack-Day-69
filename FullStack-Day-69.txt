@@ -1,0 +1,99 @@
+Day 69:
+==========
+
+Data Types in JavaScript
+
+JavaScript is a dynamically typed language, meaning variables don’t need a fixed data type.
+
+There are Primitive and Non-Primitive data types.
+Today we’ll focus on Primitive Data Types.
+
+1) String Data Type
+
+Used to store text
+
+Written inside single quotes, double quotes, or backticks
+
+Example:
+
+let name = "Nikhil";
+let city = 'Hyderabad';
+let message = `Welcome to JavaScript`;
+
+typeof name; // "string"
+
+
+✔ Strings are immutable (cannot be changed directly).
+
+2) Boolean Data Type
+
+Holds only two values: true or false
+
+Commonly used in conditions and comparisons
+
+Example:
+
+let isLoggedIn = true;
+let isAdmin = false;
+
+typeof isLoggedIn; // "boolean"
+
+
+✔ Very important for if, while, and logical operations.
+
+3) Null Data Type
+
+Represents intentional absence of a value
+
+Assigned manually by the programmer
+
+Example:
+
+let result = null;
+
+typeof result; // "object" (JavaScript bug)
+
+
+⚠ Interview Note:
+Although null is a primitive type, typeof null returns "object" — this is a known JS bug.
+
+4) Undefined Data Type
+
+A variable that is declared but not assigned any value
+
+Example:
+
+let x;
+
+typeof x; // "undefined"
+
+
+✔ Automatically assigned by JavaScript.
+
+5) Number Data Type
+
+Stores integers and floating-point numbers
+
+Also includes special values like NaN and Infinity
+
+Example:
+
+let age = 25;
+let price = 99.99;
+let value = NaN;
+
+typeof age; // "number"
+
+
+✔ JavaScript has only one number type (no int, float separately).
+
+Quick Summary Table
+Data Type	Example	typeof
+String	"Hello"	string
+Boolean	true	boolean
+Null	null	object
+Undefined	let x;	undefined
+Number	100, 10.5	number
+Interview One-Liner 💡
+
+Primitive data types store single, immutable values and are copied by value.
